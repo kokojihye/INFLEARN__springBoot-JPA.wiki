@@ -1,7 +1,5 @@
-# JPA활용 1
-
-## 1.어노테이션
-### 1-1.`@ManyToONe`과 `@OneToMany`
+# 1.어노테이션
+## 1-1.`@ManyToONe`과 `@OneToMany`
 
 @ManyToOne, @OneToMany는 엔티티를 정의하고 매핑할 때 사용하는 어노테이션이다.<br>
 ![image](https://github.com/kokojihye/INFLEARN__springBoot-JPA/assets/95533614/a614e19d-12af-4c84-90ed-c2826b4c22ca)<br>
@@ -11,12 +9,12 @@
 또한, 이 어노테이션은 연관관계의 주인이 필요하다.
 주인은 가만히 두고 관계의 주인이 아닌 쪽에 `(mappedBy="")`를 어노테이션에 붙여 써주면 된다.
 
-### 1-2.`@Inheritance`
+# 1-2.`@Inheritance`
 (strategy = InheritanceType.SINGLE_TABLE)
 (strategy = InheritanceType.JOIN)
 (strategy = InheritanceType.TABLE_PER_CLASS)
 
-### 1-3.`@Enumerated`
+# 1-3.`@Enumerated`
 (EnumType.ORDINAL)
 (EnumType.STRING)
 
